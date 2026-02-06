@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="소스 파일\Map">
+      <UniqueIdentifier>{59408f89-5c84-46e9-aeb8-6a1e96080102}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Map\Vilage">
+      <UniqueIdentifier>{16481a81-9678-45a4-8136-f5270c4452ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Map\Store">
+      <UniqueIdentifier>{9aa6297b-4053-4a7b-9949-947e068c2fcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Map\Field">
+      <UniqueIdentifier>{04a8e4ef-c531-4258-bf4c-85084431fcd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Player">
+      <UniqueIdentifier>{d0cf7554-0ac4-4d18-ad77-2540f24f77fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Scene">
+      <UniqueIdentifier>{f8df5f90-fb90-4b66-8107-607ef03c2189}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Scene\StartGame">
+      <UniqueIdentifier>{823ce3c7-e3fd-4ec3-ae80-7e88c921d1f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Scene\MainGame">
+      <UniqueIdentifier>{1da686ef-42fd-46c7-8a0a-91b7db8988db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Quest">
+      <UniqueIdentifier>{84594441-b8fc-4b46-b12d-27898d3efa5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Quest\Control">
+      <UniqueIdentifier>{61a40513-13db-4614-8136-ef1132476512}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Quest\QuestUtil">
+      <UniqueIdentifier>{a1237eb2-0aa9-4616-ad5d-ce9967e57f48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Quest\Reward">
+      <UniqueIdentifier>{02c7845d-17a0-47e5-8e56-556762d464c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\NPC">
+      <UniqueIdentifier>{0c7560d5-dcd2-4084-8806-ca5ae05500d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\NPC\Quest">
+      <UniqueIdentifier>{039d07d0-4706-4273-840d-e9b27e62d10a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\임시">
+      <UniqueIdentifier>{79c62b30-5bb4-4716-98fd-4632a54c003c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Character">
+      <UniqueIdentifier>{7b2b7305-250f-4739-994b-27942e3a32c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Character\Monster">
+      <UniqueIdentifier>{164d1dce-afa3-485a-a6d6-be48664d5b22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Character\Job">
+      <UniqueIdentifier>{9a9c2df8-542a-413d-a41e-92619bb8868b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Battle">
+      <UniqueIdentifier>{0b0d682b-8990-44ef-bce7-754613818d02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Skill">
+      <UniqueIdentifier>{4b2a4610-6c80-4180-a3cb-3fce0b66b68c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Armor">
+      <UniqueIdentifier>{8b8dd85c-068f-4174-8d04-a5da379c7673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Potion">
+      <UniqueIdentifier>{f341af57-ce60-4a04-b81f-9bd3a42c2945}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Inventory">
+      <UniqueIdentifier>{0da7c01a-fb93-45b5-8211-abef00e9ae3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\MyRoom">
+      <UniqueIdentifier>{7c271698-263e-4f96-b287-772294aed115}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\StoreIn">
+      <UniqueIdentifier>{be241397-ff68-4abd-aadb-c5ce8417e602}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Spoil">
+      <UniqueIdentifier>{4be304c4-246f-4003-83a6-54ac24fba327}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CField.cpp">
+      <Filter>소스 파일\Map\Field</Filter>
+    </ClCompile>
+    <ClCompile Include="CMainGame.cpp">
+      <Filter>소스 파일\Scene\MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CMap.cpp">
+      <Filter>소스 파일\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>소스 파일\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene.cpp">
+      <Filter>소스 파일\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="CStartGame.cpp">
+      <Filter>소스 파일\Scene\StartGame</Filter>
+    </ClCompile>
+    <ClCompile Include="CStore.cpp">
+      <Filter>소스 파일\Map\Store</Filter>
+    </ClCompile>
+    <ClCompile Include="CVillage.cpp">
+      <Filter>소스 파일\Map\Vilage</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuest.cpp">
+      <Filter>소스 파일\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuestControl.cpp">
+      <Filter>소스 파일\Quest\Control</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuestUtil.cpp">
+      <Filter>소스 파일\Quest\QuestUtil</Filter>
+    </ClCompile>
+    <ClCompile Include="CReward.cpp">
+      <Filter>소스 파일\Quest\Reward</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuestNpc.cpp">
+      <Filter>소스 파일\NPC\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="TextFinalRPG.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CNpc.cpp">
+      <Filter>소스 파일\NPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CSkill.cpp">
+      <Filter>소스 파일\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="CCharacter.cpp">
+      <Filter>소스 파일\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="CJob.cpp">
+      <Filter>소스 파일\Character\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonster.cpp">
+      <Filter>소스 파일\Character\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="CItem.cpp">
+      <Filter>소스 파일\임시</Filter>
+    </ClCompile>
+    <ClCompile Include="CObj.cpp">
+      <Filter>소스 파일\임시</Filter>
+    </ClCompile>
+    <ClCompile Include="CBattle.cpp">
+      <Filter>소스 파일\Battle</Filter>
+    </ClCompile>
+    <ClCompile Include="CWeapon.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="CArmor.cpp">
+      <Filter>소스 파일\Armor</Filter>
+    </ClCompile>
+    <ClCompile Include="CInventory.cpp">
+      <Filter>소스 파일\Inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyRoom.cpp">
+      <Filter>소스 파일\MyRoom</Filter>
+    </ClCompile>
+    <ClCompile Include="CPotion.cpp">
+      <Filter>소스 파일\Potion</Filter>
+    </ClCompile>
+    <ClCompile Include="CSpoil.cpp">
+      <Filter>소스 파일\Spoil</Filter>
+    </ClCompile>
+    <ClCompile Include="CStoreIn.cpp">
+      <Filter>소스 파일\StoreIn</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CField.h">
+      <Filter>소스 파일\Map\Field</Filter>
+    </ClInclude>
+    <ClInclude Include="CMainGame.h">
+      <Filter>소스 파일\Scene\MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="CMap.h">
+      <Filter>소스 파일\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>소스 파일\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene.h">
+      <Filter>소스 파일\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="CStartGame.h">
+      <Filter>소스 파일\Scene\StartGame</Filter>
+    </ClInclude>
+    <ClInclude Include="CStore.h">
+      <Filter>소스 파일\Map\Store</Filter>
+    </ClInclude>
+    <ClInclude Include="CVillage.h">
+      <Filter>소스 파일\Map\Vilage</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuest.h">
+      <Filter>소스 파일\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuestControl.h">
+      <Filter>소스 파일\Quest\Control</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuestUtil.h">
+      <Filter>소스 파일\Quest\QuestUtil</Filter>
+    </ClInclude>
+    <ClInclude Include="CReward.h">
+      <Filter>소스 파일\Quest\Reward</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuestNpc.h">
+      <Filter>소스 파일\NPC\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="CNpc.h">
+      <Filter>소스 파일\NPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CSkill.h">
+      <Filter>소스 파일\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="CCharacter.h">
+      <Filter>소스 파일\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="CJob.h">
+      <Filter>소스 파일\Character\Job</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonster.h">
+      <Filter>소스 파일\Character\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="CItem.h">
+      <Filter>소스 파일\임시</Filter>
+    </ClInclude>
+    <ClInclude Include="CObj.h">
+      <Filter>소스 파일\임시</Filter>
+    </ClInclude>
+    <ClInclude Include="CBattle.h">
+      <Filter>소스 파일\Battle</Filter>
+    </ClInclude>
+    <ClInclude Include="CWeapon.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="CArmor.h">
+      <Filter>소스 파일\Armor</Filter>
+    </ClInclude>
+    <ClInclude Include="CInventory.h">
+      <Filter>소스 파일\Inventory</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyRoom.h">
+      <Filter>소스 파일\MyRoom</Filter>
+    </ClInclude>
+    <ClInclude Include="CPotion.h">
+      <Filter>소스 파일\Potion</Filter>
+    </ClInclude>
+    <ClInclude Include="CSpoil.h">
+      <Filter>소스 파일\Spoil</Filter>
+    </ClInclude>
+    <ClInclude Include="CStoreIn.h">
+      <Filter>소스 파일\StoreIn</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
